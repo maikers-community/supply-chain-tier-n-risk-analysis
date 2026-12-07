@@ -1,0 +1,46 @@
+[
+ {
+  "id": "N1",
+  "date": "2026-12-07",
+  "source": "Chemical Trade Wire (simulated)",
+  "headline": "Polyvest Petrochemicals halts Antwerp polyolefin site after cracker fault; restart expected in about four weeks",
+  "body": "Polyvest Petrochemicals said it has temporarily shut its Antwerp polyethylene and polypropylene production after a technical fault at its feed cracker. The company expects a restart in roughly four weeks. Customers across Europe have been told to expect allocation of PE100 and PP grades.",
+  "expected": {
+   "company": "S11",
+   "weeks": 4
+  }
+ },
+ {
+  "id": "N2",
+  "date": "2026-12-07",
+  "source": "Port Daily (simulated)",
+  "headline": "Short strike at Rotterdam container terminal ends after one day",
+  "body": "A one-day strike at a Rotterdam terminal ended overnight. Operations are back to normal.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "N3",
+  "date": "2026-12-07",
+  "source": "Regional Weather (simulated)",
+  "headline": "Heavy snow warning for Salzburg region",
+  "body": "Heavy snow is forecast in the Salzburg area for the next two days, road transport may be delayed.",
+  "expected": {
+   "company": "S07",
+   "weeks": 0.3
+  }
+ },
+ {
+  "id": "N4",
+  "date": "2026-12-07",
+  "source": "Market Brief (simulated)",
+  "headline": "Unrelated chemicals maker reports quarterly profit",
+  "body": "A chemicals company with no link to PolyPipe's network reports Q3 earnings above forecasts.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ }
+]

@@ -1,0 +1,22 @@
+id,name,country,city,lat,lon,tier,buffer_days
+S01,Rhein Polymer Handel,DE,Cologne,50.94,6.96,1,4
+S02,Baltic Compounds,PL,Gdansk,54.35,18.65,1,3
+S03,Nordic PVC Distribution,DE,Hamburg,53.55,9.99,1,10
+S04,ColorTec Masterbatch,FR,Lyon,45.76,4.84,1,15
+S05,StabChem,BE,Ghent,51.05,3.72,1,20
+S06,PackRight,PL,Lodz,51.76,19.46,1,10
+S07,Alpen Filler,AT,Salzburg,47.8,13.04,1,20
+S08,Gulf Polymers Trading,NL,Rotterdam,51.92,4.48,1,10
+S09,Iberia Resins,ES,Tarragona,41.12,1.25,1,7
+S10,AsiaPoly Export,KR,Ulsan,35.54,129.31,1,20
+S11,Polyvest Petrochemicals,BE,Antwerp,51.22,4.4,2,3
+S12,Nordlyst Polyolefins,SE,Stenungsund,58.07,11.82,2,8
+S13,Vinylis Chemicals,DE,Schkopau,51.39,11.96,2,10
+S14,Carbonex,DE,Hanau,50.13,8.92,2,12
+S16,Rhine Crackers,NL,Rotterdam,51.89,4.3,3,5
+S17,Baltic Refinery,PL,Gdansk,54.4,18.7,3,10
+S18,Salt & Chlor Works,DE,Bitterfeld,51.62,12.32,3,8
+S19,Silesia Resins,PL,Katowice,50.26,19.02,1,10
+S20,ColorLine Masterbatch,IT,Milan,45.46,9.19,1,10
+S22,Adria Polyolefins,IT,Trieste,45.65,13.78,1,8
+S23,Egeus Polymers,TR,Aliaga,38.8,26.97,1,12

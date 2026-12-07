@@ -1,0 +1,146 @@
+[
+ {
+  "id": "F01",
+  "date": "2026-12-07",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Fire at Rhine Crackers: Rotterdam ethylene cracker shut for six weeks",
+  "body": "A fire in the furnace section has forced Rhine Crackers to shut its Rotterdam cracker. The operator expects the unit to stay offline for about six weeks while damaged equipment is replaced.",
+  "expected": {
+   "company": "S16",
+   "weeks": 6
+  }
+ },
+ {
+  "id": "F02",
+  "date": "2026-12-06",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Strike halts Baltic Refinery in Gdansk; union announces three-week walkout",
+  "body": "Workers at Baltic Refinery have stopped naphtha and ethylene output in Gdansk. The union says the strike will last three weeks unless wage talks resume.",
+  "expected": {
+   "company": "S17",
+   "weeks": 3
+  }
+ },
+ {
+  "id": "F03",
+  "date": "2026-12-05",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "River flooding forces Vinylis Chemicals to stop Schkopau PVC production for two weeks",
+  "body": "Flood water from the Saale has reached the Vinylis Chemicals site in Schkopau. The company has stopped PVC resin production and expects a restart in two weeks after the clean-up.",
+  "expected": {
+   "company": "S13",
+   "weeks": 2
+  }
+ },
+ {
+  "id": "F04",
+  "date": "2026-12-07",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Rotterdam opens new cruise terminal ahead of spring season",
+  "body": "The city of Rotterdam has opened a new cruise terminal. Officials expect more visitors from April.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F05",
+  "date": "2026-12-06",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Polyvesta Foods recalls fruit yoghurt batch after labelling error",
+  "body": "Fictional dairy group Polyvesta Foods recalls one yoghurt batch because the allergen label was misprinted. Production continues normally.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F06",
+  "date": "2026-12-06",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Fire at Nordchip AG wafer fab in Dresden halts chip output for three weeks",
+  "body": "Fictional chipmaker Nordchip AG has shut its Dresden fab after a fire in a clean room. The company expects three weeks of downtime.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F07",
+  "date": "2026-12-05",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Rhein Polymer Handel expands Cologne warehouse capacity",
+  "body": "Distributor Rhein Polymer Handel has opened a second warehouse hall in Cologne, adding storage for polymer granulate.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F08",
+  "date": "2026-12-05",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Two-day snow warning for the Salzburg region",
+  "body": "Heavy snow is expected around Salzburg on Tuesday and Wednesday. Road transport may be slower for two days.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F09",
+  "date": "2026-12-04",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Strike at fictional Gdansk Yard Services shipyard enters second week",
+  "body": "Welders at the fictional Gdansk Yard Services shipyard continue their strike for a second week; ship repairs are delayed.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F10",
+  "date": "2026-12-04",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "European polyethylene prices edge higher in thin December trading",
+  "body": "Market commentary: spot polyethylene prices rose slightly this week as buyers restocked before year end.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F11",
+  "date": "2026-12-03",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Heatwave keeps tourists away from southern Spain beaches",
+  "body": "An unusual December heatwave has hit southern Spain. Hotels report fewer bookings.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ },
+ {
+  "id": "F12",
+  "date": "2026-12-02",
+  "source": "Synthetic Wire (simulated)",
+  "synthetic": true,
+  "headline": "Fictional carmaker Voltana Motors reports record quarterly deliveries",
+  "body": "Voltana Motors, a fictional electric car brand, delivered more vehicles than ever in the last quarter.",
+  "expected": {
+   "company": null,
+   "weeks": 0
+  }
+ }
+]

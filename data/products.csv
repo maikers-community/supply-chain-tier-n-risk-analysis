@@ -1,0 +1,8 @@
+id,name,plant,meters_per_week,price_eur_m,margin_eur_m
+PE100-110,PE100 pressure pipe 110mm SDR11,P_HAM,60000,9.2,2.1
+PE100-160,PE100 pressure pipe 160mm SDR11,P_HAM,25000,19.0,4.0
+PE100-63,PE100 pressure pipe 63mm SDR11,P_POZ,90000,3.9,0.9
+PP-DR-200,PP drain pipe 200mm,P_HAM,40000,7.8,1.6
+PP-DR-110,PP drain pipe 110mm,P_POZ,70000,3.1,0.7
+PVC-SW-160,PVC sewer pipe 160mm,P_HAM,45000,8.5,1.9
+PVC-SW-250,PVC sewer pipe 250mm,P_POZ,20000,17.0,3.4

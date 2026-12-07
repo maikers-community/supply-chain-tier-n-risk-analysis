@@ -1,0 +1,23 @@
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#F7F7F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2328"
+linkColor = "#1D4ED8"
+borderColor = "#E5E7EB"
+baseRadius = "6px"
+showWidgetBorder = true
+# system fonts only: identical online and offline, nothing downloaded
+font = "-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif"
+codeFont = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7F5"
+textColor = "#1F2328"
+borderColor = "#E5E7EB"
+
+[client]
+toolbarMode = "minimal"

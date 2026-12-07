@@ -1,0 +1,12 @@
+id,name,unit,category,qualification_required
+M_PE100,PE100 granulate,t,polymer,1
+M_PP,PP copolymer granulate,t,polymer,1
+M_PVC,PVC-U resin compound,t,polymer,0
+M_MB,Carbon black masterbatch,t,additive,0
+M_STAB,Heat stabiliser,t,additive,0
+M_CACO3,Calcium carbonate filler,t,filler,0
+M_PACK,Packaging film & caps,t,component,0
+M_ETH,Ethylene,t,raw,0
+M_NAPH,Naphtha,t,raw,0
+M_CL2,Chlorine,t,raw,0
+M_CB,Carbon black,t,raw,0

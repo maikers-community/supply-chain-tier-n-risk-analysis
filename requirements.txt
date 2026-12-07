@@ -1,0 +1,7 @@
+neo4j
+fastapi
+uvicorn
+openai
+streamlit
+pandas
+requests
